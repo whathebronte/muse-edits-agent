@@ -23,12 +23,12 @@ Want the manual route? `prompts/00-master-prompt.md` is a paste-in version of th
 
 ## Prerequisites
 
-- A paid Muse plan (the nightly builds and review passes do real work; a free plan will not stretch to this)
+- A Muse account, free or paid: trying the kit and the whole core setup (gear proof, style study, read back, trial edit) works on a free plan. A paid plan is needed only if you switch on the overnight practice add-on, because nightly builds and review passes do real work every night
 - The Muse app on your phone, signed in
 - A Mac you can leave on, plugged in and awake during editing sessions, ideally overnight
 - The Muse desktop app installed on that Mac, signed in, paired, and left running
 - The Meta Edits app installed on the same Mac, signed in
-- iCloud Photos syncing between your phone and the Mac, on the same Apple account
+- A way for your phone's clips to reach the Mac: a photo library that syncs between the two (iCloud Photos is the reference setup), or a folder you copy clips into
 - A cloud drive folder (Google Drive works well) for finished exports, delivered as links
 - Optional: an ElevenLabs account or similar, if you want voiceovers in a clone of your own voice
 
@@ -36,16 +36,16 @@ Your Muse will check each of these with you during setup and tell you exactly wh
 
 ## What's inside
 
-- `START-HERE.md` — the onboarding script for your Muse agent: the stages, in order, with what to check and what to ask you at each one
-- `BRIEFING.md` — the agent's spec: setup, the one-driver rule, how a job runs end to end, the editing rules, the nightly practice system with its reviewer and rubric, watchdogs, and the ten biggest lessons
-- `prompts/` — the working instructions:
-  - `00-master-prompt.md` — the paste-in version of the whole setup, if you would rather drive it manually
-  - `01-edits-agent-charter.md` — the standing rules for the Edits agent chat
-  - `02-practice-system.md` — how the nightly practice engine runs: slots, sourcing, files, feedback handling
-  - `03-reviewer-rubric.md` — the independent reviewer's instructions and the full 100 point rubric
-- `templates/` — starter files the practice system keeps: `SYSTEM.md`, `FEEDBACK.md`, `RUN-LOG.md`, `TRACK-LEDGER.md`, and `CONFIG.md`, the configuration file: the original owner's parameter values (lengths, text, music, voice, exports, disk thresholds, landing format) collected in one place as the reference configuration, kept separate from the universal system in the prompts, so your Muse sets your values from a study of your own work at setup and writes them into your copy
-- `DESIGN-SYSTEM.md` — a complete design language for boards and spaces (trackers, pipelines, lists): colour tokens with one colour per status, typography, components, card and declutter rules, finish details, and the phone-width verification discipline. Optional, and independent of the Edits agent: hand it to your Muse whenever you want a space built, and it will build to this language. It also instructs the agent to keep a UI learnings doc (starter in `templates/UI-LEARNINGS.md`) where your feedback on spaces accumulates, so the design rules sharpen the way you actually like things
-- `spaces/` — recreatable templates for three specific spaces, structure and behaviour included, all personal data removed: an Invites tracker (invitations, RSVPs, clashes), a Brand Collabs tracker (pitches, live campaigns, invoices), and an Edits Queue (the review board for editing work, with its two-way wiring between the board, the agent's builds and your chat). `prompts/04-spaces-build.md` is the prompt that builds all three
+- `START-HERE.md`: the onboarding script for your Muse agent: the stages, in order, with what to check and what to ask you at each one
+- `BRIEFING.md`: the agent's spec: setup, the one-driver rule, how a job runs end to end, the editing rules, the nightly practice system with its reviewer and rubric, watchdogs, and the ten biggest lessons
+- `prompts/`: the working instructions:
+  - `00-master-prompt.md`: the paste-in version of the whole setup, if you would rather drive it manually
+  - `01-edits-agent-charter.md`: the standing rules for the Edits agent chat
+  - `02-practice-system.md`: how the nightly practice engine runs: slots, sourcing, files, feedback handling
+  - `03-reviewer-rubric.md`: the independent reviewer's instructions and the full 100 point rubric
+- `templates/`: starter files the practice system keeps: `SYSTEM.md`, `CONFIG.md` (the configuration file: the original owner's parameter values, lengths, text, music, voice, exports, disk thresholds, landing format, collected in one place as the reference configuration, kept separate from the universal system in the prompts, so your Muse sets your values from a study of your own work at setup and writes them into your copy), `RUN-LOG.md`, `FEEDBACK.md`, `LEARNINGS.md`, `HANDOFF.md`, `POOL.md`, `TRACK-LEDGER.md`, `BOARD-RELAY-STATE.json`, and `UI-LEARNINGS.md`
+- `DESIGN-SYSTEM.md`: a complete design language for boards and spaces (trackers, pipelines, lists): colour tokens with one colour per status, typography, components, card and declutter rules, finish details, and the phone-width verification discipline. Optional, and independent of the Edits agent: hand it to your Muse whenever you want a space built, and it will build to this language. It also instructs the agent to keep a UI learnings doc (starter in `templates/UI-LEARNINGS.md`) where your feedback on spaces accumulates, so the design rules sharpen the way you actually like things
+- `spaces/`: recreatable templates for three specific spaces, structure and behaviour included, all personal data removed: an Invites tracker (invitations, RSVPs, clashes), a Brand Collabs tracker (pitches, live campaigns, invoices), and an Edits Queue (the review board for editing work, with its two-way wiring between the board, the agent's builds and your chat). `prompts/04-spaces-build.md` is the prompt that builds all three
 
 ## How it runs, in one paragraph
 

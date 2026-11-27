@@ -6,10 +6,10 @@ These are templates, not copies. They carry the structure, behaviour, data model
 
 ## What is here
 
-- `invites/TEMPLATE.md` — the Invites space: layout, card face, statuses, data model, behaviours
-- `brand-collabs/TEMPLATE.md` — the Brand Collabs space: sections, stages, invoices, data model, behaviours
-- `edits-queue/TEMPLATE.md` — the Edits Queue space: the queue and its one-running-job lock, the review sections, the published actions, and the two-way wiring (event-driven patching, the polling relay, and chat write-back)
-- `../prompts/04-spaces-build.md` — the prompt to give your Muse to build all three
+- `invites/TEMPLATE.md`: the Invites space: layout, card face, statuses, data model, behaviours
+- `brand-collabs/TEMPLATE.md`: the Brand Collabs space: sections, stages, invoices, data model, behaviours
+- `edits-queue/TEMPLATE.md`: the Edits Queue space: the queue and its one-running-job lock, the review sections, the published actions, and the two-way wiring (event-driven patching, the polling relay, and chat write-back)
+- `../prompts/04-spaces-build.md`: the prompt to give your Muse to build all three
 
 ## How the design works
 

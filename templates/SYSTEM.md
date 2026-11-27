@@ -21,9 +21,8 @@ Voiceover: one of the three reels only.
 ## Rubric
 
 - Version: 1.0 ([date])
-- Pass mark: 80 of 100
+- Pass mark and goalpost: per the configuration file
 - Full rubric: see the reviewer instructions in the setup repo (`prompts/03-reviewer-rubric.md`), copied here once adopted: [paste or link]
-- Goalpost rule: any 100, or a rolling 7 day v2 average of 95, tightens the rubric within a day
 
 ## Standing rules
 
@@ -32,26 +31,29 @@ Voiceover: one of the three reels only.
 
 ## Pool index
 
-- Albums and recents categorised, clip counts, used log: [location]
+- Albums and recents categorised, clip counts, used log: see Files below (`POOL.md`)
 - Refreshed: [cadence, e.g. weekly]
 
 ## Files
 
-- Configuration: [location] (the owner's parameter values: lengths, text, music, voice, exports, disk thresholds, landing format; starter in `templates/CONFIG.md`)
-- Run log: [location]
-- Feedback file: [location]
-- Learnings checklist: [location]
-- Handoff file: [location]
-- Track ledger: [location] (one line per track use across all editing work; 14 day cooldown; see `templates/TRACK-LEDGER.md`)
-- Board relay state file: [location]
+The default layout is one practice folder (default name `Edits Practice`) holding these files under fixed names. The paths below are that layout; if yours lives somewhere else, write the real paths here once, and every other file in the system points back to this list.
+
+- Configuration: `Edits Practice/CONFIG.md` (the owner's parameter values: lengths, text, music, voice, exports, disk thresholds, landing format; starter in `templates/CONFIG.md`)
+- Run log: `Edits Practice/RUN-LOG.md`
+- Feedback file: `Edits Practice/FEEDBACK.md`
+- Learnings checklist: `Edits Practice/LEARNINGS.md`
+- Handoff file: `Edits Practice/HANDOFF.md`
+- Track ledger: `Edits Practice/TRACK-LEDGER.md` (one line per track use across all editing work; cooldown per the configuration file; see `templates/TRACK-LEDGER.md`)
+- Pool index: `Edits Practice/POOL.md`
+- Board relay state file: `Edits Practice/board-relay-state.json` (shape in `templates/BOARD-RELAY-STATE.json`)
 
 ## Storage
 
 - Staging workspace: [external drive folder, or named local staging folder]
-- Fallback staging folder (internal disk, hard 3 day cap, swept at every build and delivery): [location]
-- Free space gate: park export heavy work and flag the creator under [threshold, e.g. 15 GB] free on the internal disk
-- Cleanup: staging copies on an external drive are deleted outright; copies on the internal disk are binned; the weekly disk audit permanently clears the agent's own binned staging copies after 3 days and reports both trash sizes
-- Project retention (swept nightly by the delivery run; the weekly disk audit is the backstop): a job's scout and stringout projects delete at job close, once its items are ruled; closed practice projects auto-delete 3 days after the creator's ruling; a delivered job's latest master project is kept at most 7 days from delivery, then auto-deleted; scratch and test projects auto-delete at 3 days old; a reopened project restarts its window; unreviewed work is never auto-deleted under any tier; delivered brand projects are candidates at 30 days and are deleted only on the creator's verdict on a named list; projects tied to a deliverable still owed are never touched
+- Fallback staging folder (internal disk, hard cap per the configuration file, swept at every build and delivery): [location]
+- Free space gate: park export heavy work and flag the creator under the gate in the configuration file
+- Cleanup: staging copies on an external drive are deleted outright; copies on the internal disk are binned; the weekly disk audit permanently clears the agent's own binned staging copies after the configured cap and reports both trash sizes
+- Project retention (swept nightly by the delivery run; the weekly disk audit is the backstop; every delay below is the value in the configuration file): a job's scout and stringout projects delete at job close, once its items are ruled; closed practice projects auto-delete after the configured delay following the creator's ruling; a delivered job's latest master project is kept at most the configured master retention from delivery, then auto-deleted; scratch and test projects auto-delete at the configured age; a reopened project restarts its window; unreviewed work is never auto-deleted under any tier; delivered brand projects are candidates at the configured age and are deleted only on the creator's verdict on a named list; projects tied to a deliverable still owed are never touched
 - Disk delta: every build measures the project library and loose files at start and close and reports the delta at close; a pre-night health check projects the night's footprint against the free space gate
 
 ## Review board

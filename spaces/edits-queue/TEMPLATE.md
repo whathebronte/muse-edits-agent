@@ -61,19 +61,19 @@ One record per work item:
 
 The agent drives the space through published actions; the creator only taps. Build at least these:
 
-- `getboard` — the running job (or none) and the waiting jobs in order
-- `addjob` — add a job to the end of the waiting queue, with name and note
-- `startnext` — start the first waiting job, enforcing the lock above
-- `markexportdone` — set the running job's export mark
-- `marksecondpassdone` — set the running job's second pass mark
-- `clearjob` — remove the running job once both marks are set
-- `removejob` — remove any job regardless of state (escape hatch)
-- `addworkitem` — add a delivered piece to Ready for review
-- `getworkitems` — all work items grouped by status, in the deterministic order above
-- `submitverdict` — record a verdict (approve, changes, fail) with an optional feedback note; moves the item
-- `savefeedback` — save or replace a feedback note without changing status
-- `redeliverworkitem` — return a Changes requested item to Ready for review after a fix pass lands, updating its version (and its drive link when given); refuses items that are not in Changes requested
-- `renameworkitem` — update an item's title only, preserving its status, version, link, score and feedback
+- `getboard`: the running job (or none) and the waiting jobs in order
+- `addjob`: add a job to the end of the waiting queue, with name and note
+- `startnext`: start the first waiting job, enforcing the lock above
+- `markexportdone`: set the running job's export mark
+- `marksecondpassdone`: set the running job's second pass mark
+- `clearjob`: remove the running job once both marks are set
+- `removejob`: remove any job regardless of state (escape hatch)
+- `addworkitem`: add a delivered piece to Ready for review
+- `getworkitems`: all work items grouped by status, in the deterministic order above
+- `submitverdict`: record a verdict (approve, changes, fail) with an optional feedback note; moves the item
+- `savefeedback`: save or replace a feedback note without changing status
+- `redeliverworkitem`: return a Changes requested item to Ready for review after a fix pass lands, updating its version (and its drive link when given); refuses items that are not in Changes requested
+- `renameworkitem`: update an item's title only, preserving its status, version, link, score and feedback
 
 ## The wiring, direction one: the board is the live picture
 
@@ -92,7 +92,7 @@ Two safeguards: never add a work item that is already on the board (match on tit
 **The relay: board taps reach the agent by polling.** The creator acts on the board by tapping: starting a job, submitting a verdict, leaving a feedback note, flipping the progress marks. Those taps have to reach the editing agent promptly, as instructions: a started job is a content request to pick up, a verdict is a ruling, a feedback note is a note on that item. Be honest about the mechanism: a tap inside a space fires no webhook and no event an agent can subscribe to, so a small scheduled relay polls the board instead. It works like this:
 
 1. Every interval (15 minutes works), the relay reads the board (jobs and work items) and reads its state file.
-2. The state file is a JSON snapshot of what the relay last reported: the running job's identity and marks, the waiting job ids, and every work item's id, status and feedback.
+2. The state file is a JSON snapshot of what the relay last reported: the running job's identity and marks, the waiting job ids, and every work item's id, status and feedback. Its canonical shape is `../../templates/BOARD-RELAY-STATE.json`.
 3. It diffs. New events are: a job started or joined the queue; a work item whose status changed (a verdict); a work item whose feedback changed; a progress mark flipping to done.
 4. If there are events, it sends one message to the editing agent's chat listing them plainly: for a job, its name and its note in full; for a verdict, the item title and the new verdict; for feedback, the item title and the note.
 5. Only after that send succeeds does it rewrite the state file from the current board. If the send fails, the state stays untouched so the next run retries. Nothing is forwarded twice, and nothing is silently dropped.

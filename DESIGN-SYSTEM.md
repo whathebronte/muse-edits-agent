@@ -129,7 +129,7 @@ Keep the count of status colours to these five. If a sixth state seems needed, s
 - **Rhythm:** 16px between cards and sections. Inside groups use 4px (tile grids), 8 to 12px (controls), or 2px (title and its subtitle). Tight within groups, generous between them.
 - **Grid of repeated cards:** 1 column on phones, 2 from 640px, 3 from 1024px.
 - **Overview row:** on 768px and wider, two cards side by side at 1fr / 2fr (summary card plus filters-and-legend card). Stacked on phones.
-- **Breakpoints to test:** 1440, 1024, 768 and 390 px wide. Nothing may scroll sideways.
+- **Breakpoints to test:** 1440, 1024, 768, 402 and 390 px wide. Nothing may scroll sideways. The deciding phone check is the 402 x 874 viewport at DPR 3 in section 12; 402 is in this list so the layout breakpoints and the verification target cannot drift apart.
 - Content inside a card that lists things reads straight across: label on the left with the detail right beside it (grid `minmax(9rem, max-content) 1fr`), not pushed to opposite edges. Below 480px it stacks.
 - The colour key (legend) sits at the very bottom of the page: coloured dots and short labels only, no heading, no long explanatory text.
 - No big number tiles competing for attention. At most one key number card per screen, and only when a single number genuinely matters (a countdown, a balance).

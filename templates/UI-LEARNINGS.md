@@ -14,7 +14,7 @@ The living notebook behind the design system. `DESIGN-SYSTEM.md` is the spec: th
 ## Entry format
 
 ```
-### YYYY-MM-DD — topic
+### YYYY-MM-DD: topic
 What happened / what the owner said.
 Rule going forward: ...
 ```

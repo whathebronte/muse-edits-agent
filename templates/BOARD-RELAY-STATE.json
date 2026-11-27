@@ -1,0 +1,1 @@
+{"runningJob":{"exportDone":false,"id":"job-id","name":"Job name","secondPassDone":false},"waitingJobIds":["job-id"],"workItems":[{"feedback":"","id":"item-id","status":"review"}]}

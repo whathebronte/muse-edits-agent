@@ -46,6 +46,15 @@ This template ships filled with the **reference configuration**: the original se
 - Voiceover reels per night. Reference example: 1.
 - Build nights and times. Reference example: weeknights, build in the small hours (from 01:00), delivery at a fixed morning time (07:55).
 - Rubric and pass mark. Reference example: quality 90 plus speed 10; pass mark 80 of 100.
+- Goalpost. Reference example: any set scoring 100, or a rolling 7 day v2 average reaching 95, tightens the rubric within a day.
+- Speed points gate. Reference example: speed points count only if quality reaches about 80% of its marks.
+
+## Photo-sequence builds
+
+- Hash flag threshold. Reference example: a perceptual hash distance of hamming 12 or under between frames in different scenes flags the pair for a full-size eye check.
+- Stop motion hold. Reference example: 5 or 6 frames at 30fps per frame.
+- Varied single hold. Reference example: about 0.3s per photo.
+- Reference shape. Reference example: 21 scenes of 3 stills (63 stills) as a starting shape, never a floor.
 
 ## Disk and storage
 
@@ -59,6 +68,7 @@ This template ships filled with the **reference configuration**: the original se
   - Delivered brand projects are candidates at 30 days, deleted only on the creator's verdict on a named list
   - Unreviewed work is never auto-deleted, under any tier
 - Disk delta. Reference example: every build reports its disk delta at close (project library and loose files, start versus close).
+- Raw retention. Reference example: raw clips are kept at least 90 days after posting, then archived to a drive rather than deleted.
 - Health check. Reference example: a pre-night health check projects the night's footprint against the free space gate.
 
 ## Board and landing
@@ -66,4 +76,4 @@ This template ships filled with the **reference configuration**: the original se
 - Landing line, sent in the editing chat at the moment an item enters Ready for review, one line per landing, never batched. Reference example format:
   `landed: <item title> · <version> · <one-line description> · score <score>`
   The score clause is omitted when the item carries no score. The description is the item's board line (its concept or hook).
-- Launcher badge. Reference example: in the same pass as any board patch that changes the Ready for review count, the queue's launcher tile badge is updated inline from a fresh board read, with the payload built programmatically from a fresh read of the launcher tiles, changing only the badge field (omitted at zero), and read back to confirm.
+- Launcher badge (only where the setup has a spaces launcher; where there is none, there is no badge). Reference example: in the same pass as any board patch that changes the Ready for review count, the queue's launcher tile badge is updated inline from a fresh board read, with the payload built programmatically from a fresh read of the launcher tiles, changing only the badge field (omitted at zero), and read back to confirm.

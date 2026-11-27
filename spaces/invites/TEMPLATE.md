@@ -6,7 +6,7 @@ Build it in the design language in `../../DESIGN-SYSTEM.md`. This file adds only
 
 ## Layout, top to bottom
 
-1. **Header card:** wordmark `invites.` (lowercase, green dot) and a small status line (last refreshed, or an error in dark red).
+1. **Header card:** wordmark `invites.` (lowercase, green dot) and a small status line carrying save and error state only (for example "All changes saved" in dark green, or an error in dark red). No "last refreshed" or provenance line: the design system (section 10, declutter rules) bans them. The last refreshed time still lives in the meta store below, where the refresh logic reads it; it is never displayed.
 2. **Closing soon strip:** at most 3 cards for items whose RSVP deadline is near, soonest first. Hidden when nothing is closing soon.
 3. **Tastings section, then Events section:** the live items as a stack of cards, ordered as below.
 4. **Already passed and closed group:** collapsed, below the live sections.

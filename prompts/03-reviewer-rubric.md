@@ -2,6 +2,10 @@
 
 Instructions for the reviewer pass in the practice system. The reviewer is a separate agent session from the builder. It never touches the editing app. It judges the plan, the script, preview frames and the export, cold.
 
+## How the reviewer is set up and handed work
+
+The reviewer is a dedicated agent session, created once when the practice system is set up (or when the quality bar add-on is switched on): a separate chat, or a spawned subagent, seeded with this file and the creator's configuration, and nothing of the builder's working notes. It is not the builder wearing a second hat, and it is never the session that built the piece. The builder hands over work by sending that session one payload per set: the plan (concept, hook, beat list, music pick with its ledger check), the script if there is one, preview frames, the exported file, the set's slot (benchmark, fresh or experiment), and the rubric version in force. The builder then waits for the scored reply (scores plus specific catches) before building v2, and hands v2 over the same way for the re-score. If no reviewer session exists, there is no review: the system runs in its degraded mode and delivers v1 unscored, labelled unscored.
+
 ## How the review runs
 
 1. The builder finishes v1 and hands over: the plan, the script (if any), preview frames, the export, and the set's slot (benchmark, fresh or experiment).
@@ -28,12 +32,12 @@ Quality, 90 points:
 
 For videos without voiceover, the two voice criteria drop out and the total is scaled to 100, stated plainly in the score line.
 
-Speed, 10 points: computed from logged times, never judged by eye, and measured against the size of the job (clips handled, minutes of footage scouted, beats in the final cut, voice blocks, export passes). Only the editing phase earns speed points; file transfer time is infrastructure and is logged separately. Speed points count only if quality reaches about 80% of its marks, so rushing never pays.
+Speed, 10 points: computed from logged times, never judged by eye, and measured against the size of the job (clips handled, minutes of footage scouted, beats in the final cut, voice blocks, export passes). Only the editing phase earns speed points; file transfer time is infrastructure and is logged separately. Speed points count only if quality reaches the configured quality gate for speed points, so rushing never pays.
 
 ## Pass mark and the moving goalpost
 
-- Pass mark: 80 of 100.
-- When any set scores 100, or the rolling 7 day v2 average reaches 95, tighten the rubric within a day: raise the pass mark, demand more inside existing criteria, promote proven experiment criteria into the main rubric, tighten the speed bands.
+- Pass mark: the configured pass mark, held in the owner's configuration file.
+- When any set scores 100, or the rolling 7 day v2 average reaches the configured goalpost threshold, tighten the rubric within a day: raise the pass mark, demand more inside existing criteria, promote proven experiment criteria into the main rubric, tighten the speed bands.
 - Record every rubric change in the system file with its version and date. Scores in the run log always name the rubric version they were scored under.
 
 ## What the reviewer must always check, whatever the rubric says
@@ -41,7 +45,7 @@ Speed, 10 points: computed from logged times, never judged by eye, and measured 
 - Every factual word in on-screen text is true of the footage.
 - Text verified on the export, not the timeline: size, placement, readability against the real background, face clearance, safe zones on both Instagram and TikTok.
 - Music justified in one line against the three tests.
-- The music pick verified against the track ledger: the plan's stated last-used date is correct, and the pick is outside the 14 day cooldown, or an exception is logged on the ledger line (recreation mirror, a track the creator named, a written brand requirement). A pick inside cooldown without a logged exception is a fail, the same class as a music pick that clashes with the copy's tone.
+- The music pick verified against the track ledger: the plan's stated last-used date is correct, and the pick is outside the configured cooldown, or an exception is logged on the ledger line (recreation mirror, a track the creator named, a written brand requirement). A pick inside cooldown without a logged exception is a fail, the same class as a music pick that clashes with the copy's tone.
 - Loudness measured on the exported file itself, in stereo, with a proper loudness tool. An in-app or loop meter reading is not evidence: those read low.
 - Head silence measured on the final export at two thresholds (about -50 dB and about -40 dB), re-measured by the reviewer rather than read off the builder's log: a log claim that does not reproduce on the reviewer's own measurement is a catch.
 - Voice joins listened to, every one: an audible pause between voice blocks reads as AI and is a catch. The last two joins are checked explicitly, because loose joins hide at the end of a reel.
@@ -50,6 +54,6 @@ Speed, 10 points: computed from logged times, never judged by eye, and measured 
 - The hook's promise is visibly kept by the cut, including a payoff in the final beat if the hook asks for one.
 - The hook sits in one place for the whole reel, in a single position that works against the hardest frame in the cut. A hook split across two positions, or moved per beat, is a catch.
 - Text treatment matches the reel's energy: a typing animation or typing sound effect on a relaxed, chill reel is a defect. On those reels the line should sit static from the first frame for the whole reel.
-- Lines are level where the footage has lines to check: on any beat built on signage, architecture, product tables or horizons, the dominant edges were measured on the export and sit within about 0.2 degrees of level. A second pass that called a tilted beat level by eye, without measuring, is itself a catch.
+- Lines are level where the footage has lines to check: on any beat built on signage, architecture, product tables or horizons, the dominant edges were measured on the export and sit within the configured straightening tolerance of level. A second pass that called a tilted beat level by eye, without measuring, is itself a catch.
 - Story effort: a story that is a single clip plus a music track, with no visible editorial work (no cut structure, no deliberate choice), fails on effort however clean it looks.
 - No known headline defects are being passed down the line for the creator to find.

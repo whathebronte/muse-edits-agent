@@ -6,7 +6,7 @@ Build it in the design language in `../../DESIGN-SYSTEM.md`. This file adds only
 
 ## Layout, top to bottom
 
-1. **Header card:** wordmark `brandcollabs.` (lowercase, green dot) and a small status line (last refreshed, or an error in dark red).
+1. **Header card:** wordmark `brandcollabs.` (lowercase, green dot) and a small status line carrying save and error state only (for example "All changes saved" in dark green, or an error in dark red). No "last refreshed" or provenance line: the design system (section 10, declutter rules) bans them. The last refreshed time still lives in the meta store below, where the refresh logic reads it; it is never displayed.
 2. **Incoming requests section:** new pitches awaiting your decision.
 3. **Ongoing section:** accepted, live collaborations.
 4. **Invoices section:** with the outstanding total shown at the top of the section.
