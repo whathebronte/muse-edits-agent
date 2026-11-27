@@ -19,7 +19,7 @@ That is the whole job. Your Muse opens the repo, reads `START-HERE.md`, and runs
 
 **Muse agents:** if your user pointed you at this repo, go straight to `START-HERE.md` and run the onboarding exactly as written there.
 
-Prefer paper? `BRIEFING.md` is the full briefing as one document, and `prompts/00-master-prompt.md` is a paste-in version of the same setup, if you would rather drive it manually.
+Want the manual route? `prompts/00-master-prompt.md` is a paste-in version of the same setup, driven from the same repo link. `BRIEFING.md` is the full spec it runs from, written for your Muse rather than for you.
 
 ## Prerequisites
 
@@ -37,16 +37,20 @@ Your Muse will check each of these with you during setup and tell you exactly wh
 ## What's inside
 
 - `START-HERE.md` — the onboarding script for your Muse agent: the stages, in order, with what to check and what to ask you at each one
-- `BRIEFING.md` — the full briefing: setup, the one-driver rule, how a job runs end to end, the editing rules, the nightly practice system with its reviewer and rubric, watchdogs, and the ten biggest lessons
+- `BRIEFING.md` — the agent's spec: setup, the one-driver rule, how a job runs end to end, the editing rules, the nightly practice system with its reviewer and rubric, watchdogs, and the ten biggest lessons
 - `prompts/` — the working instructions:
   - `00-master-prompt.md` — the paste-in version of the whole setup, if you would rather drive it manually
   - `01-edits-agent-charter.md` — the standing rules for the Edits agent chat
   - `02-practice-system.md` — how the nightly practice engine runs: slots, sourcing, files, feedback handling
   - `03-reviewer-rubric.md` — the independent reviewer's instructions and the full 100 point rubric
-- `templates/` — starter files the practice system keeps: `SYSTEM.md`, `FEEDBACK.md`, `RUN-LOG.md`, `TRACK-LEDGER.md`, and `CONFIG.md`, the configuration file: the original owner's parameter values (lengths, text, music, voice, exports, disk thresholds, landing format) collected in one place as the reference configuration, kept separate from the universal system in the prompts, so your Muse asks for your values at setup and writes them into your copy
+- `templates/` — starter files the practice system keeps: `SYSTEM.md`, `FEEDBACK.md`, `RUN-LOG.md`, `TRACK-LEDGER.md`, and `CONFIG.md`, the configuration file: the original owner's parameter values (lengths, text, music, voice, exports, disk thresholds, landing format) collected in one place as the reference configuration, kept separate from the universal system in the prompts, so your Muse sets your values from a study of your own work at setup and writes them into your copy
 - `DESIGN-SYSTEM.md` — a complete design language for boards and spaces (trackers, pipelines, lists): colour tokens with one colour per status, typography, components, card and declutter rules, finish details, and the phone-width verification discipline. Optional, and independent of the Edits agent: hand it to your Muse whenever you want a space built, and it will build to this language. It also instructs the agent to keep a UI learnings doc (starter in `templates/UI-LEARNINGS.md`) where your feedback on spaces accumulates, so the design rules sharpen the way you actually like things
 - `spaces/` — recreatable templates for three specific spaces, structure and behaviour included, all personal data removed: an Invites tracker (invitations, RSVPs, clashes), a Brand Collabs tracker (pitches, live campaigns, invoices), and an Edits Queue (the review board for editing work, with its two-way wiring between the board, the agent's builds and your chat). `prompts/04-spaces-build.md` is the prompt that builds all three
 
 ## How it runs, in one paragraph
 
 You stay the curator: you pick the clips and name the job. The agent writes the concept and hook first, gets any voiceover script approved before building, cuts in Edits, verifies everything on the exported file (never just the timeline), and delivers drive links with ready-to-post captions. Nothing is ever posted for you. Overnight, a practice system builds three sets (a benchmark recreation of your own posted work, a fresh cut, and one experiment), a separate reviewer agent scores them against a 100 point rubric, only the fixed second version reaches you, and every correction you give becomes a written rule the next build starts from.
+
+## Later: spaces and the design system
+
+Not part of the Edits setup. If you later ask your Muse for a space, tracker or board, it builds to `DESIGN-SYSTEM.md`, and at the same time starts a UI learnings doc from `templates/UI-LEARNINGS.md` in your workspace: every correction or preference you give on a space goes into it as a dated entry, your Muse reads it before every space build or edit, and when a learning hardens into a standing rule it distills it into your copy of the design system. The spec stays the present-tense truth; the learnings doc is the history behind it. Ready-made templates for three spaces live under `spaces/` (an Invites tracker, a Brand Collabs tracker, and the Edits Queue, which the practice add-on wires into the nightly system) with a build prompt at `prompts/04-spaces-build.md`; ask for the trackers if you want spaces like those.
