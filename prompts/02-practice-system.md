@@ -1,6 +1,6 @@
 # The nightly practice system
 
-Standalone instructions for setting up the practice engine described in section 5 of `BRIEFING.md`. The Edits agent runs this; the creator only reviews the morning delivery and gives feedback.
+Standalone instructions for setting up the practice engine described in section 5 of `BRIEFING.md`. The Edits agent runs this; the creator only reviews the morning delivery and gives feedback. Parameter values named here (lengths, cooldowns, thresholds, cadence) resolve to the owner's configuration file; the starter in `templates/CONFIG.md` carries the original setup's values as the reference configuration.
 
 ## What runs
 
@@ -8,7 +8,7 @@ Standalone instructions for setting up the practice engine described in section 
 - **Morning delivery job** (scheduled, fixed morning time): reads the review board first (verdicts and feedback left there count as rulings and are never re-asked), then posts a short pointer to the board in the creator's chat. Only items in play are mentioned; approved or closed items drop off.
 - **Watchdog** (event driven): switched on by the build job when a run starts, switched off by the delivery job when it ends. While active it checks the handoff file and run log for movement; on a stall of roughly 12 to 35 minutes it first tries to unblock the run itself (nudge or re-dispatch), and only escalates to the creator if the unblock fails or the blocker needs the creator.
 - **Board relay** (scheduled, short interval, 15 minutes works): polls the Edits Queue board and forwards new taps (a job started or queued, a verdict, a feedback note, a progress mark flipping to done) to the agent's chat, deduped against a saved state file that is only rewritten after a successful send.
-- **Disk audit** (scheduled, weekly): runs the staging sweep and the project retention tiers, and reports what it deleted and any candidates awaiting the creator's verdict. Silent when there is nothing to report.
+- **Disk hygiene** (nightly sweep plus weekly audit): the morning delivery run sweeps the staging folders and the project retention tiers nightly (see Staging and disk), and a weekly disk audit backstops it, reporting what it deleted and any candidates awaiting the creator's verdict. A pre-night health check projects the night's footprint against the free space gate and flags trouble before the build starts. Silent when there is nothing to report.
 
 ## The three sets
 
@@ -26,6 +26,7 @@ Story effort bar: a practice story that is one clip plus a music track is not a 
 
 - Practice may scout the camera roll and albums freely: unused and unposted footage first, reuse allowed and logged.
 - No-repeat windows: an event or session window that anchored a set may not anchor another set the next night, and should not repeat within the same week unless the creator asks. At least two of the three sets each night come from windows the practice has never built from. Unused clips from a used window are not fresh content; when a benchmark hunt blocks, hunt a fresh window, not the leftovers.
+- Real jobs consume windows too: a session that anchored a real job counts as consumed for practice sourcing, exactly like a window that anchored a set. Do not re-mine it for a practice set right after; the creator notices the repetition even when every clip in it is technically unused.
 - Maintain a pool index: albums and recents categorised, with clip counts and a used log, refreshed weekly.
 - The creator's posted archive timestamps point at their densest shooting windows; unused footage clusters there. Hunt there first.
 - Ask the creator to keep raw clips at least 90 days after posting, then archive to a drive rather than deleting.
@@ -45,12 +46,31 @@ Create these from the templates in `templates/` at setup, and treat each as the 
 ## The build loop, per set
 
 1. Plan first: concept in one line, exact hook text, beat list, music pick with a one line justification (tone match, freshness, adds something) plus the pick's source and last-used date from the track ledger (or "never used"), target length.
-2. Script (for the one voiceover reel): written to be spoken, anti-AI-sounding pass, creator approval is not required for practice scripts unless the creator asks, but the script must pass the same quality bar as a real job.
+2. Script (for the one voiceover reel): written to be spoken, anti-AI-sounding pass, creator approval is not required for practice scripts unless the creator asks, but the script must pass the same quality bar as a real job. Two script and stitch checks are part of the bar: scan the script for sentence-initial "so" (at most one per script, never the default opener), and after stitching, listen to every join between voice blocks: an audible pause at a join reads as AI, so keep joins tight with natural micro-gaps, and check the last two joins explicitly, because loose joins hide at the end of the reel.
 3. Build v1.
 4. Independent review (see `prompts/03-reviewer-rubric.md`).
 5. Fix the catches into v2. Re-score v2.
 6. Export and second pass on the export itself.
 7. Only v2 is presented in the morning delivery, with its score, a ready-to-post caption, and at most one or two specific asks for the creator.
+
+## Photo-sequence builds: the audit standard
+
+Some sets are built from still photographs (stop motion, photo dumps). Their defect class is sameness the eye forgives in a grid and catches in playback, so every photo-based build runs this audit before sign-off, at viewer level:
+
+- **Moment map.** Before sign-off, list each scene's moment in one line. The same moment may not appear in two scenes; burst frames belong inside one scene only.
+- **Viewer-level similarity.** A very similar photo counts as the same photo. Raw and edited copies of one moment are the same photo, and so are two-device copies of it. Duplicates come out; never swap a duplicate for its twin to fill a slot.
+- **Hash flags are flags, not passes.** A perceptual-hash distance at or under the flag threshold (reference: hamming 12) between frames in different scenes must be cleared by eye on full-size frames. Run the check on the final export's segments, matched back to their source photos, not only on the source stills: a burst split across scenes can pass a source-level check and still be one moment.
+- **Identity at full size.** Every person frame in the final export is classified (creator, partner, other, neither) on full-size frames against the face reference, and the classification list ships with the build report. Never identity from filenames or thumbnails. No partner-solo frames: the partner appears only in two-shots with the creator.
+- **Belonging.** Every frame belongs to a scene set, or is clearly different and varied. A frame that belongs to no set and is not clearly different is an orphan, and orphans come out.
+- **Progression order.** Material with a natural order (getting ready, dressing, makeup on then off) plays in the order the action actually happens: in a getting-ready sequence the dressed scene comes first. A dressed shot dropped into the middle of a topless run reads as a sore thumb and breaks the sequence, even when every scene is individually clean and the rest of the audit passes.
+- **Taste exclusions.** No takeaway packaging, gadget-in-hand, branded-card or plain restaurant-table filler shots.
+
+The two photo formats are separate formats, never mixed in one piece:
+
+- **Variant A, stop motion:** scenes of two to three frames from one moment, strict short holds (reference: 5 or 6 frames at 30fps).
+- **Variant B, varied singles:** different, varied photos with slower holds (reference: about 0.3s each) so every photo registers.
+
+A varied single sitting between burst scenes is an orphan picture, which is a defect. Scene and still counts are defaults, not floors: the reference shape (21 scenes of 3, 63 stills) is a starting point. Build exactly as many honest scenes as the chosen window genuinely holds; a shorter piece is the honest outcome, and padding to reach the count is a defect.
 
 ## Speed gates and queue discipline
 
@@ -71,13 +91,16 @@ Finished work is reviewed on the Edits Queue space (build spec: `spaces/edits-qu
 - **Chat verdicts go back to the board.** When the creator rules on an item in chat, submit the verdict to the board in the same flow, with their notes condensed to the actionable points as the feedback; a note without a verdict is saved as feedback, status untouched. Immediately after, sync the relay state file for exactly the items written, from a fresh board read, so the relay does not echo your own write-back as a fresh tap.
 - **The morning delivery reads the board first.** Anything already ruled on, in the space or in chat, is logged and dropped from the delivery. The delivery itself is a short pointer: night ready, items waiting in Ready for review, one line per set, blockers, at most one or two asks.
 - **Fix passes come back to the board.** When a fix on a Changes requested item is delivered, return the item to Ready for review in the same flow as the drive update, using the board's redeliver action with the new version (and the drive link if it changed). A fixed item must never be left sitting in Changes requested after its fix has landed: downstream surfaces read the board and would keep reporting the old state. Board titles never contain an em dash or an en dash; use the colon pattern (Job: Reel) or the practice comma pattern (Night 5, Set 1 Reel), and fix a wrong title with the board's rename action, which changes the title only and preserves everything else.
+- **Landing lines.** The moment an item enters Ready for review, send one landing line in the creator's chat, in the configured format (the reference shape lives in `templates/CONFIG.md`): title, version, the item's one line description, and its score when it carries one. One line per landing, sent at the moment it lands, never batched into the morning delivery.
+- **Launcher badge.** In the same pass as any board patch that changes the Ready for review count (a landing, a redelivery, a verdict write-back), update the queue's launcher tile badge: compute the count from a fresh board read, build the update payload programmatically from a fresh read of the launcher's tiles, change only the badge field (omit it when the count is zero), and read back to confirm the badge landed and the tile set is unchanged. Never hand-assemble or retype the tile payload: a hand-carried payload can drop a tile. A periodic badge checker is the backstop, not the mechanism.
 
 ## Staging and disk
 
 - Stage in the one named workspace agreed at setup (an external drive if the creator has one, otherwise a named local folder), with a fallback folder on the internal disk used when the drive is not mounted. The fallback is capped at 3 days: every build and delivery run first sweeps it and bins anything older.
-- Before any Photos export, check the internal disk's free space. Under 15 GB free, park the export heavy work and flag the creator.
+- Before any Photos export, check the internal disk's free space. Under the configured gate (reference: 15 GB free), park the export heavy work and flag the creator.
 - Log every staged file's path in the run log; delivery cleanup clears exactly those paths. Staging copies on an external drive are deleted outright; copies on the internal disk are binned.
-- Project retention is the weekly disk audit's job (see What runs): closed practice projects auto-delete 3 days after the creator's ruling; delivered brand projects only on a named-list verdict.
+- Project retention runs nightly, not weekly: the morning delivery sweep deletes each project whose tier conditions are met, and the weekly disk audit is the backstop. Tiers: a job's scout and stringout projects delete at job close, once its items are ruled; closed practice projects auto-delete 3 days after the creator's ruling; a delivered job's latest master project is kept at most 7 days from delivery, then auto-deleted; scratch and test projects auto-delete at 3 days old. Unreviewed work is never auto-deleted under any tier; delivered brand projects only on a named-list verdict.
+- Every build measures the project library and the loose import files at start and at close, and reports the disk delta at close. A pre-night health check projects the night's footprint against the free space gate.
 
 ## Feedback handling
 
