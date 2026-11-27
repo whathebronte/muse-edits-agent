@@ -4,9 +4,9 @@
 
 You found this kit, chose it, and pointed your own Muse at it. That choice is the whole basis of what follows: this page is a guide you handed to your Muse yourself, in your own chat, and the setup described here runs because you asked for it. Nothing here starts on its own.
 
-- Your one step: open the Muse app, start a new chat, and send this message: "Set me up from this repo: https://github.com/<your-account>/muse-edits-agent" (with the real account name of wherever you got this kit in place of <your-account>)
+- Your one step: open `prompts/00-master-prompt.md` in this repo, copy the whole file, and paste it into a fresh Muse chat as your first message, with this repo linked at the end: "https://github.com/<your-account>/muse-edits-agent" (with the real account name of wherever you got this kit in place of <your-account>).
 - That is the whole job from your side. Your Muse works through the rest of this guide and leads from there; you do not need to read further.
-- Prefer to drive it manually? Copy the prompt in `prompts/00-master-prompt.md` into a fresh chat instead, with this repo linked in the message. If a step asks you to attach a file (like `BRIEFING.md`): on the phone app, tap the + button beside the message box and pick the file; on a computer, drag the file into the chat window.
+- You can also try sending your Muse the repo link on its own and asking it to set you up from there; that works in some setups, but the paste is the reliable way in. If a step asks you to attach a file (like `BRIEFING.md`): on the phone app, tap the + button beside the message box and pick the file; on a computer, drag the file into the chat window.
 
 Everything below is the setup itself: what happens, stage by stage, when your Muse runs it for you. It is written so you can read any of it yourself if you want to. Most people do not: their Muse leads, and they just answer as it goes.
 
@@ -39,7 +39,7 @@ If something is missing, that is fine: stage 2 covers setting it up with you, on
 - This guide assumes you are not technical. The language stays simple, the steps stay small, and your Muse carries the setup: you mostly say yes or no, and you are never handed a raw checklist to work through alone.
 - One style rule runs through everything your Muse writes for you: no em dashes.
 
-This page carries the greeting, stage 1 and the stop pattern in full. The operating detail for stages 2 to 6 (how each stage is run, what gets proven, and what happens when something goes wrong) lives in section 8 of `BRIEFING.md`, the kit's operating guide, and your Muse works from there for those stages. The master prompt in `prompts/00-master-prompt.md` carries the same flow as a single prompt, for the manual route described above.
+This page carries the greeting, stage 1 and the stop pattern in full. The operating detail for stages 2 to 6 (how each stage is run, what gets proven, and what happens when something goes wrong) lives in section 8 of `BRIEFING.md`, the kit's operating guide, and your Muse works from there for those stages. The master prompt in `prompts/00-master-prompt.md` carries the same flow as a single prompt, for the paste route described above.
 
 ## The stages, in order
 

@@ -6,20 +6,24 @@ This repo is the quick start. The full briefing is inside, written so you can ha
 
 ## Quick start
 
-You do not read this repo. Your Muse does.
+You do not read this repo. Your Muse does. The way in is a paste:
 
-1. Open the Muse app and start a new chat.
-2. Send your Muse this one message:
+1. Open `prompts/00-master-prompt.md` in this repo (the file view here on GitHub) and copy the whole file.
+2. Open the Muse app, start a new chat, and paste it in as your first message, adding this repo's link at the end.
+
+That is the whole job from your side. The pasted prompt makes your Muse read the rest of the kit through its GitHub connection and run the onboarding from there: it explains the plan in plain language, checks your prerequisites with you one by one, sets everything up stage by stage, and asks you only for the things only a human can do (installing apps, signing in, approving).
+
+Sharing this kit with someone? Hand them this:
 
 ```
-Set me up from this repo: https://github.com/whathebronte/muse-edits-agent
+To set up your own Edits agent: open prompts/00-master-prompt.md in this repo, copy the whole file, and paste it into a new Muse chat as your first message: https://github.com/whathebronte/muse-edits-agent
 ```
 
-That is the whole job. Your Muse opens the repo, reads `START-HERE.md`, and runs the onboarding from there: it explains the plan in plain language, checks your prerequisites with you one by one, sets everything up stage by stage, and asks you only for the things only a human can do (installing apps, signing in, approving).
+You can also try simply sending your Muse the repo link and asking it to set you up from there; that route works in some setups, but the paste is the one that works everywhere.
 
-**Muse agents:** if your user pointed you at this repo, go straight to `START-HERE.md` and run the onboarding exactly as written there.
+**Muse agents:** if your user pasted the master prompt, run the onboarding exactly as it and `BRIEFING.md` describe. If your user pointed you at this repo directly, go to `START-HERE.md` and run the onboarding exactly as written there.
 
-Want the manual route? `prompts/00-master-prompt.md` is a paste-in version of the same setup, driven from the same repo link. `BRIEFING.md` is the full spec it runs from, written for your Muse rather than for you.
+`BRIEFING.md` is the full spec the setup runs from, written for your Muse rather than for you.
 
 ## Prerequisites
 
@@ -39,7 +43,7 @@ Your Muse will check each of these with you during setup and tell you exactly wh
 - `START-HERE.md`: the onboarding script for your Muse agent: the stages, in order, with what to check and what to ask you at each one
 - `BRIEFING.md`: the agent's spec: setup, the one-driver rule, how a job runs end to end, the editing rules, the nightly practice system with its reviewer and rubric, watchdogs, and the ten biggest lessons
 - `prompts/`: the working instructions:
-  - `00-master-prompt.md`: the paste-in version of the whole setup, if you would rather drive it manually
+  - `00-master-prompt.md`: the paste-in prompt that starts the whole setup (see Quick start)
   - `01-edits-agent-charter.md`: the standing rules for the Edits agent chat
   - `02-practice-system.md`: how the nightly practice engine runs: slots, sourcing, files, feedback handling
   - `03-reviewer-rubric.md`: the independent reviewer's instructions and the full 100 point rubric

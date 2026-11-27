@@ -1,6 +1,6 @@
 # Master prompt: set up my Edits agent
 
-Copy this into a fresh Muse chat, with this repo linked in the same message: https://github.com/<your-account>/muse-edits-agent. Your agent needs the whole repo, not one file: the stages below use the briefing, the charter, the configuration template and the other templates. (The README quick start sends the same repo link as a one line message; this prompt is the longer version of the same door.) It makes your agent drive the whole setup in stages and verify each stage, instead of trying to do everything at once.
+Copy this into a fresh Muse chat, with this repo linked in the same message: https://github.com/<your-account>/muse-edits-agent. Your agent needs the whole repo, not one file: the stages below use the briefing, the charter, the configuration template and the other templates. (This prompt is the kit's main way in: the README quick start points here.) It makes your agent drive the whole setup in stages and verify each stage, instead of trying to do everything at once.
 
 ---
 
