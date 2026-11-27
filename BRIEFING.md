@@ -173,25 +173,25 @@ Where yours come from at setup: the agent derives them from your own work, not f
 
 ### What a file level audit of your own posts teaches
 
-At some point, have your agent audit your own posted reels and stories at file level: text presence and placement, shot lengths, loudness, what the first and last frames show. A few hundred of your own posts is a better style guide than any trend report, because it measures what your audience actually rewarded. The rules below are what one such audit produced; treat them as the worked example, and re-derive your own numbers rather than copying these.
+At some point, have your agent audit your own posted reels and stories at file level: text presence and placement, shot lengths, loudness, what the first and last frames show. A few hundred of your own posts is a better style guide than any trend report, because it measures what your audience actually rewarded. The rules below are written in the shape of what one such audit produces; treat them as the worked example. The figures in them are invented round numbers, included to show the shape of a finding, not anyone's real measurements: re-derive your own numbers rather than copying these.
 
 **Reels:**
 
-- Open on yourself: face or body filling a bright first frame. In the audit, face-first openings earned roughly three times the median likes of place-first openings.
-- Hook text is optional, never the engine. Fewer than half the audited reels carried any text in the first two seconds, and the top performers were not the text-heavy ones. If you use a hook line, keep it to one short line, present from the first frame.
+- Open on yourself: face or body filling a bright first frame. In the example audit, face-first openings earned about double the median likes of place-first openings (invented figure; the lesson is the gap, not the number).
+- Hook text is optional, never the engine. In the example audit, about half the reels carried any text in the first two seconds, and the top performers were not the text-heavy ones. If you use a hook line, keep it to one short line, present from the first frame.
 - Typing openers do not outperform static ones. If you use one, keep the text pinned for the full opening segment rather than letting it vanish.
-- Holds beat cuts. The top group's median first shot ran about five seconds and its last shot about six; do not chop a strong take to hit a beat count.
+- Holds beat cuts. In the example audit, the top group's median first shot ran about four seconds and its last shot about five; do not chop a strong take to hit a beat count.
 - Montage around yourself, with scale changes (close, wide, detail) rather than a run of same-scale shots.
 - Close on a held frame of yourself, or a brand end card. No outros, no calls to action, anywhere.
 - Never: text stacks of three or more lines, all-caps meme text pinned for a whole reel, letterboxed openings, graphics covering the lower frame through the hook window, an opener where you are unidentifiable for the first seconds, any mid-reel black frame.
 
 **Stories:**
 
-- Restraint is the style. In the audit, about half the stories carried no added text at all, and the large majority carried nothing beyond a tiny corner tag. Default to no text; add only a corner tag or one short line when it earns its place. No polls, questions, countdowns, GIFs or hashtags appeared anywhere in the audited set.
+- Restraint is the style. In the example audit, about half the stories carried no added text at all, and the large majority carried nothing beyond a tiny corner tag. Default to no text; add only a corner tag or one short line when it earns its place. No polls, questions, countdowns, GIFs or hashtags appeared anywhere in the example set.
 - You are the subject in about half of stories; the rest are the place, the food, the moment.
-- Text, when present, is one idea, in your caption case rules, roughly 1 to 1.6% of frame height, parked at an edge, with at most a couple of emoji at the line's end.
+- Text, when present, is one idea, in your caption case rules, roughly 1 to 2% of frame height, parked at an edge, with at most a couple of emoji at the line's end.
 - Sequencing is diary order: the day as it happened. Do not impose a narrative arc on stories.
-- Duration sat around eight seconds median, most stories a single take; montage beats, when used, ran about 0.8 seconds.
+- Duration sat around ten seconds median in the example audit, most stories a single take; montage beats, when used, ran about a second.
 
 ### Never do these
 

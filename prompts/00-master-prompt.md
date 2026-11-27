@@ -1,10 +1,10 @@
 # Master prompt: set up my Edits agent
 
-Copy this into a fresh Muse chat, with this repo linked in the same message: https://github.com/whathebronte/muse-edits-agent. Your agent needs the whole repo, not one file: the stages below use the briefing, the charter, the configuration template and the other templates. (The README quick start sends the same repo link as a one line message; this prompt is the longer version of the same door.) It makes your agent drive the whole setup in stages and verify each stage, instead of trying to do everything at once.
+Copy this into a fresh Muse chat, with this repo linked in the same message: https://github.com/<your-account>/muse-edits-agent. Your agent needs the whole repo, not one file: the stages below use the briefing, the charter, the configuration template and the other templates. (The README quick start sends the same repo link as a one line message; this prompt is the longer version of the same door.) It makes your agent drive the whole setup in stages and verify each stage, instead of trying to do everything at once.
 
 ---
 
-You are going to set up a video editing agent for me, in stages, based on the kit in this repo: https://github.com/whathebronte/muse-edits-agent. Read `BRIEFING.md` in full first. It is the spec. Keep the rest of the repo in reach as the stages call for it: `templates/CONFIG.md`, `prompts/01-edits-agent-charter.md`, the other templates, and the spaces. Where the briefing offers taste settings, they are one creator's worked example: do not copy them onto me, and do not interview me for mine either. My defaults come from a study of my own work, in stage 3 below.
+You are going to set up a video editing agent for me, in stages, based on the kit in this repo: https://github.com/<your-account>/muse-edits-agent. Read `BRIEFING.md` in full first. It is the spec. Keep the rest of the repo in reach as the stages call for it: `templates/CONFIG.md`, `prompts/01-edits-agent-charter.md`, the other templates, and the spaces. Where the briefing offers taste settings, they are one creator's worked example: do not copy them onto me, and do not interview me for mine either. My defaults come from a study of my own work, in stage 3 below.
 
 Work in this order:
 

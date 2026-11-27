@@ -2,7 +2,7 @@
 
 ## If you are a person, this page is yours
 
-- Your one step: open the Muse app, start a new chat, and send this message: "Set me up from this repo: https://github.com/whathebronte/muse-edits-agent"
+- Your one step: open the Muse app, start a new chat, and send this message: "Set me up from this repo: https://github.com/<your-account>/muse-edits-agent" (with the real account name of wherever you got this kit in place of <your-account>)
 - That is the whole job. Your Muse reads everything below and leads from there; you do not need to read further.
 - Prefer to drive it manually? Copy the prompt in `prompts/00-master-prompt.md` into a fresh chat instead, with this repo linked in the message. If a step asks you to attach a file (like `BRIEFING.md`): on the phone app, tap the + button beside the message box and pick the file; on a computer, drag the file into the chat window.
 

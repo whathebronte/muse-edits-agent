@@ -30,7 +30,7 @@ This template ships filled with the **reference configuration**: the original se
 
 ## Voice
 
-- Default voice source. Reference example: the creator's voice clone, settings locked once accepted (multilingual model, stability 0.55, similarity 0.78, style 0.15, speaker boost on).
+- Default voice source. Reference example: the creator's voice clone, settings locked once accepted. The settings themselves (model, stability, similarity, style, speaker boost) are personal to each voice and are never published in this template; onboarding fills this slot from the owner's own voice setup, and the values live only in the owner's copy.
 - Generation blocks. Reference example: short blocks of two to four sentences, plain text, no pause markup.
 - Credit warnings. Reference example: at 80% and 90% of plan.
 

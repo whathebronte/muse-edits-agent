@@ -57,7 +57,7 @@ One record per collaboration:
 - brand, title
 - agency (optional)
 - contact name, contact email
-- fee, stored as the exact text it arrived as (e.g. "SGD 1,500", "USD 800 + product")
+- fee, stored as the exact text it arrived as (e.g. "1,000 in your currency", "800 in your currency + product")
 - deliverables
 - stage (above)
 - product details, campaign tips
