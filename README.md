@@ -19,7 +19,7 @@ Sharing this kit with someone? Hand them this:
 To set up your own Edits agent: open prompts/00-master-prompt.md in this repo, copy the whole file, and paste it into a new Muse chat as your first message: https://github.com/whathebronte/muse-edits-agent
 ```
 
-You can also try simply sending your Muse the repo link and asking it to set you up from there; that route works in some setups, but the paste is the one that works everywhere.
+You can also try simply sending your Muse the repo link and asking it to set you up from there; that route works in some setups, but the paste is the reliable way in.
 
 **Muse agents:** if your user pasted the master prompt, run the onboarding exactly as it and `BRIEFING.md` describe. If your user pointed you at this repo directly, go to `START-HERE.md` and run the onboarding exactly as written there.
 
