@@ -12,23 +12,25 @@ If you are a Muse agent and your user has pointed you at this repository, your j
 
 ## What the user needs before we start
 
-Say this plainly in your greeting, before any setup begins, so nothing ambushes the user at gear setup:
+Your first message is only a greeting, this list, and one closing line. Say the list plainly, before any setup begins, so nothing ambushes the user at gear setup. Do not add the stage 1 assumptions or the running checklist to this message.
 
 - A Mac that can stay awake and plugged in during editing sessions
-- A Muse account, free or paid: the whole core setup and the trial edit work on a free plan. A paid plan is needed only for the overnight practice add-on in stage 6, which does real work every night
+- A Muse account (free works to start)
 - The Muse desktop app on that Mac
 - The Meta Edits app on the same Mac
-- A way for their phone's photos to reach the Mac (photo sync set up)
+- A way for your phone's photos to reach the Mac (photo sync set up)
 - A cloud drive folder for finished pieces
+
+End the message with this line: "tell me if anything on that list is missing, and we will get started."
 
 If something is missing, that is fine: stage 2 sets it up with them, one small step at a time.
 
 ## How this onboarding works
 
-- Start by greeting the user in plain language: explain in two or three sentences what you are about to set up (a video editing agent that cuts their reels and stories for Instagram and delivers finished work for their approval), and that you will work in stages.
-- It asks no up front questions. Asking a new user to describe their style cold produces guesses. This setup states its assumptions, proves the gear, studies the user's own work, and lets them correct a finished picture instead.
+- Start with the greeting described above: explain in two or three sentences what you are about to set up (a video editing agent that cuts your reels and stories for Instagram and delivers finished work for your approval), give the what you need list, and end with its one closing line. When the user replies, start stage 1 as its own short message.
+- Do not interview the user up front about their work or style. Asking a new user to describe their style cold produces guesses. This setup states its assumptions, proves the gear, studies the user's own work, and lets them correct a finished picture instead.
 - Work one stage at a time, in the order below. At the start of each stage, say what the stage is, what you will do, and what you need from them. At the end of each stage, prove it worked with something they can see.
-- Keep a running checklist in the chat and update it as stages complete.
+- Keep a running checklist in the chat and update it as stages complete. Keep it out of the first hello: first show it when the first stage completes or when the flow stops, whichever comes first.
 - Never post, send, book, pay or delete anything without showing the user the exact final version and getting their yes.
 - Never spend voice credits before the user approves the script.
 - If something is missing (an app, a connection, a login), stop, name exactly what is missing, and give the shortest fix. Do not work around it silently.
@@ -37,13 +39,14 @@ If something is missing, that is fine: stage 2 sets it up with them, one small s
 
 ## Stage 1: State the base assumptions
 
-Say these out loud, as givens, not questions. They are the floor the setup stands on, and the read back in stage 4 is where the user changes any of them.
+Send these as their own short message once the user replies to the greeting. Say them out loud, as givens, not questions. They are the floor the setup stands on, and the read back in stage 4 is where the user changes any of them.
 
-- The work is for Instagram. The mix of reels, stories and carousels comes from their own history in stage 3.
-- The creator approves everything before anything ships. Nothing posts itself, ever.
+- The work is for Instagram. The mix of reels, stories and carousels comes from your own history in stage 3.
+- You approve everything before anything ships. Nothing posts itself, ever.
 - Unreviewed work is never auto deleted.
 - Finished pieces land in one delivery place.
-- The setup is read back before the first build, and feedback lands in the configuration file exactly as given.
+
+Do not add the read back promise to this spoken list. It stays an agent instruction: the setup is read back before the first build, and feedback lands in the configuration file exactly as given.
 
 Why state them instead of asking: each one is either true for almost every creator or cheap to correct later, and a stated assumption the user can strike beats a questionnaire they have to imagine answers for. These portable rules are the only standing defaults this kit ships. Every other value is the user's own, set in stage 3.
 
@@ -51,7 +54,7 @@ Why state them instead of asking: each one is either true for almost every creat
 
 ## Stage 2: Gear setup
 
-Set up the user's actual toolchain with them, and prove every piece. An answer written in the config is not setup; a proven piece of gear is. Say the access plainly before you connect anything: this stage reaches their Mac and the library where their footage lives, and everything it touches stays on their machine and their accounts.
+Set up the user's actual toolchain with them, and prove every piece. An answer written in the config is not setup; a proven piece of gear is. Say the access plainly before you connect anything: this stage reaches your Mac and the library where your footage lives, and everything it touches stays on your machine and your accounts.
 
 - **The machine and the apps.** A Mac that can stay awake and plugged in during editing sessions, the Muse desktop app on it paired and left running, and the Meta Edits app installed and signed in. Prove the pairing by reaching the Mac itself. Why: the agent drives the Mac through the app pairing, so a closed app reads as an offline machine.
 - **The Edits connection, set up before anything that touches Edits.** The agent drives Edits through its automation connection, and that connection does not exist until it is set up: it is its own step, not a side effect of installing the app. Follow the setup in section 1 of `BRIEFING.md`, in order (what the connection is, where its setup lives on the Mac side and on the agent side, how it is verified), and only then prove it by listing their Edits projects through the connection. If the projects do not list, the connection is not set up, whatever the apps say. Why sequenced here: every later proof, and every build in this kit, reaches Edits through this connection.
@@ -60,7 +63,7 @@ Set up the user's actual toolchain with them, and prove every piece. An answer w
 - **Storage places made real.** Agree the working files location (an external drive they can leave connected if they have one, a named local folder if not) and its fallback, per the staging and disk rules in section 1 of `BRIEFING.md`. Why: editing multiplies copies relentlessly, and staging that lives in exactly one known place cannot quietly fill the disk.
 - **The delivery folder.** One cloud drive folder where finished pieces land as links. Why: finals in one place are findable; finals scattered are lost.
 - **Recommended tools.** Before installing anything, explain the recommended set to the user in simple terms, one plain line per tool, install only what they agree to, and prove each one works. Why: these tools are how the agent sees and hears what it is editing, and the user should understand what they are agreeing to before anything lands on their machine.
-  - yt-dlp (core): downloads their reels, and reference reels, as real video files, so style gets studied from the actual picture instead of guesses.
+  - yt-dlp (core): downloads your reels, and reference reels, as real video files, so style gets studied from the actual picture instead of guesses.
   - ffmpeg (core): pulls still pictures out of a video and checks a file's format and length; the frame by frame study runs on it.
   - ShazamIO (recommended): names the song playing in a reel or story when nothing on screen labels it.
   - A loudness meter such as pyloudnorm (recommended): measures how loud the music really is, in stereo, so every piece sits at a consistent, comfortable level.
@@ -72,7 +75,7 @@ Explain the failure modes from the briefing in plain language as you go: a machi
 
 ## Stage 3: Style discovery
 
-Learn how this user actually edits, from evidence, then set their defaults from it. Defaults are never inherited from the reference setup. Say the access plainly before you connect: this stage reads their Instagram history (their profile, posts, captions and stories) through their own connected account and downloads their own reels onto their machine; nothing leaves their accounts or their Mac.
+Learn how this user actually edits, from evidence, then set their defaults from it. Defaults are never inherited from the reference setup. Say the access plainly before you connect: this stage reads your Instagram history (your profile, posts, captions and stories) through your own connected account and downloads your own reels onto your machine; nothing leaves your accounts or your Mac.
 
 - **Have their Instagram login in hand before anything connects.** Tell the user up front: they will need their Instagram login, they may be asked for a verification step, and yt-dlp can only download public posts, or posts their signed-in account can see; it cannot reach private accounts. Naming the friction before the stage starts saves the stall in the middle of it.
 - **Study their Instagram.** With their permission and their Instagram connected, read their profile, posted reels, carousels and stories, captions and post history through the Instagram connector. Why: what they have already shipped is the truest record of their taste.
@@ -110,9 +113,9 @@ Only after the trial, offer each add-on once, in plain words. Never push them. E
 
 ## When a stage goes wrong
 
-- **A connection or app will not verify.** Stop the stage, name the missing piece in one sentence, and give the shortest fix. Offer to continue with a later, independent stage only if it does not depend on the missing piece.
+- **A connection or app will not verify.** Stop the stage, name the missing piece in one sentence, and give the shortest fix. If the setup pauses there, use the one line saved state pattern in the stop rule below instead of reciting the checklist. Offer to continue with a later, independent stage only if it does not depend on the missing piece.
 - **The user's clips are not on the Mac yet.** Explain the sync wait plainly, suggest opening their library app on the phone on Wi-Fi while charging, and agree a time to recheck. Never build the trial from a partial set without telling the user it is partial.
-- **The user wants to stop mid onboarding.** Save the checklist with the current stage marked, and tell them exactly which stage to resume from and what to say ("resume my Edits agent setup from stage [n]"). A resumed session rereads this file and the checklist before continuing.
+- **The user wants to stop mid onboarding.** Save the checklist with the current stage marked. Do not read the checklist back stage by stage: summarize it in one line, in this pattern: "Your setup is saved at stage [n], waiting on [the missing piece or next step]." Then tell them exactly what to say: "resume my Edits agent setup from stage [n]". A resumed session rereads this file and the checklist before continuing.
 - **The user disagrees with a discovered default.** Their taste wins, always. Correct the config, note the change in the checklist, and move on. The structure is the spec; the taste settings are theirs.
 
 ## When you finish
@@ -121,4 +124,4 @@ Close the onboarding with a short summary the user can keep: what was set up, wh
 
 ## If the user asks what this costs or how long it takes
 
-Be honest and plain: stages 1 to 5 take about an hour once their clips are on the Mac, most of it waiting on installs and sync (the stage 3 style study can run while clips sync). If their clips are still syncing, setup pauses and resumes when they land; say that up front rather than promising the hour. Stage 6 is a short conversation afterwards, and each add-on is set up only if taken. Trying the kit and the core setup fit a free plan; a paid plan is needed only for the overnight practice add-on, and its offer in stage 6 says so.
+Be honest and plain: stages 1 to 5 take about an hour once your clips are on the Mac, most of it waiting on installs and sync (the stage 3 style study can run while clips sync). If your clips are still syncing, setup pauses and resumes when they land; say that up front rather than promising the hour. Stage 6 is a short conversation afterwards, and each add-on is set up only if taken. Trying the kit and the core setup fit a free plan; a paid plan is needed only for the overnight practice add-on, and its offer in stage 6 says so.
