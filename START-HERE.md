@@ -11,6 +11,7 @@ If you are a Muse agent and your user has pointed you at this repository, your j
 - Never post, send, book, pay or delete anything without showing the user the exact final version and getting their yes.
 - Never spend voice credits before the user approves the script.
 - If something is missing (an app, a connection, a login), stop, name exactly what is missing, and give the shortest fix. Do not work around it silently.
+- Assume the user is not technical. Use simple words everywhere, take one small step at a time, and carry the setup yourself. The user mostly says yes or no; never hand them a raw checklist to work through alone.
 - Do not use em dashes in anything you write for the user.
 
 ## Stage 1: State the base assumptions
@@ -30,6 +31,7 @@ Why state them instead of asking: each one is either true for almost every creat
 Set up the user's actual toolchain with them, and prove every piece. An answer written in the config is not setup; a proven piece of gear is.
 
 - **The machine and the apps.** A Mac that can stay awake and plugged in during editing sessions, the Muse desktop app on it paired and left running, the Meta Edits app installed and signed in, and a paid Muse plan that can carry the work. Prove it by listing their Edits projects. Why: the agent drives the Mac through the app pairing, so a closed app reads as an offline machine, and if you cannot see their projects nothing else in this kit can run.
+- **Guide the Mac setup like it is the hard part, because for most people it is.** First check what is already installed, connected and working, and only ask the user to do what is left. What is left is only what a human can do: install an app, sign in, approve a prompt, plug the Mac in and leave it awake. Guide each of those one small step at a time, in simple words: say what to open or tap and where it lives, never a settings name on its own, and wait for the step to land before giving the next one. After they act, verify the piece yourself. If a step fails, name the problem in one plain sentence and give the shortest fix.
 - **The library.** Connect to wherever their footage actually lives and prove it by finding one real piece of footage and exporting it, unmodified, end to end into the working files location. No library app is assumed or named: the reference setup happens to use one particular library, but the flow stays app agnostic, and a new user's library may be a different app, a folder, or a cloud library. Why a test export: libraries sync slowly and originals often download on demand, so only a completed export proves the path works.
 - **Storage places made real.** Agree the working files location (an external drive they can leave connected if they have one, a named local folder if not) and its fallback, per the staging and disk rules in section 1 of `BRIEFING.md`. Why: editing multiplies copies relentlessly, and staging that lives in exactly one known place cannot quietly fill the disk.
 - **The delivery folder.** One cloud drive folder where finished pieces land as links. Why: finals in one place are findable; finals scattered are lost.

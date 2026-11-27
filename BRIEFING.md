@@ -21,6 +21,8 @@ This document explains, in plain language, how my short-form video editing agent
   - **A loudness meter, pyloudnorm or equivalent** (recommended): measures how loud the music really is, in stereo, so levels stay consistent instead of being guessed from an in app meter.
   - **A perceptual hash tool** (recommended): spots duplicate and near duplicate photos in a sequence, even a raw photo and its edited twin; the photo sequence audit depends on it.
 
+**Setting the Mac up is the daunting part, and the agent carries it.** The agent checks what is already installed, connected and working before asking you to do anything, then guides whatever is left one small step at a time, in simple words: what to open or tap, and where it lives, never a bare settings name. The steps that land on you are only the ones only a human can do (installing an app, signing in, approving a prompt, plugging in and leaving the Mac awake). After each step the agent verifies the piece itself instead of taking your word for it, and if something fails it names the problem in one plain sentence with the shortest fix (see the failure modes below). You should never be handed a raw checklist to work through alone.
+
 ### How clips get from phone to edit
 
 1. You shoot on your phone as normal.
