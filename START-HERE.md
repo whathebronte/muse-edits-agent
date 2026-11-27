@@ -4,7 +4,7 @@
 
 You found this kit, chose it, and pointed your own Muse at it. That choice is the whole basis of what follows: this page is a guide you handed to your Muse yourself, in your own chat, and the setup described here runs because you asked for it. Nothing here starts on its own.
 
-- Your one step: open `prompts/00-master-prompt.md` in this repo, copy the whole file, and paste it into a fresh Muse chat as your first message, with this repo linked at the end: "https://github.com/whathebronte/muse-edits-agent" (with the real account name of wherever you got this kit in place of <your-account>).
+- Your one step: open `prompts/00-master-prompt.md` in this repo, copy the whole file, and paste it into a fresh Muse chat as your first message, with this repo linked at the end: "https://github.com/whathebronte/muse-edits-agent".
 - That is the whole job from your side. Your Muse works through the rest of this guide and leads from there; you do not need to read further.
 - You can also try sending your Muse the repo link on its own and asking it to set you up from there; that works in some setups, but the paste is the reliable way in. If a step asks you to attach a file (like `BRIEFING.md`): on the phone app, tap the + button beside the message box and pick the file; on a computer, drag the file into the chat window.
 
