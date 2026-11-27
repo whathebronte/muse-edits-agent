@@ -33,6 +33,12 @@ Set up the user's actual toolchain with them, and prove every piece. An answer w
 - **The library.** Connect to wherever their footage actually lives and prove it by finding one real piece of footage and exporting it, unmodified, end to end into the working files location. No library app is assumed or named: the reference setup happens to use one particular library, but the flow stays app agnostic, and a new user's library may be a different app, a folder, or a cloud library. Why a test export: libraries sync slowly and originals often download on demand, so only a completed export proves the path works.
 - **Storage places made real.** Agree the working files location (an external drive they can leave connected if they have one, a named local folder if not) and its fallback, per the staging and disk rules in section 1 of `BRIEFING.md`. Why: editing multiplies copies relentlessly, and staging that lives in exactly one known place cannot quietly fill the disk.
 - **The delivery folder.** One cloud drive folder where finished pieces land as links. Why: finals in one place are findable; finals scattered are lost.
+- **Recommended tools.** Before installing anything, explain the recommended set to the user in simple terms, one plain line per tool, install only what they agree to, and prove each one works. Why: these tools are how the agent sees and hears what it is editing, and the user should understand what they are agreeing to before anything lands on their machine.
+  - yt-dlp (core): downloads their reels, and reference reels, as real video files, so style gets studied from the actual picture instead of guesses.
+  - ffmpeg (core): pulls still pictures out of a video and checks a file's format and length; the frame by frame study runs on it.
+  - ShazamIO (recommended): names the song playing in a reel or story when nothing on screen labels it.
+  - A loudness meter such as pyloudnorm (recommended): measures how loud the music really is, in stereo, so every piece sits at a consistent, comfortable level.
+  - A perceptual hash tool (recommended): spots duplicate and near duplicate photos in a sequence, even a raw photo and its edited twin, so the same picture never appears twice in one piece.
 
 Explain the failure modes from the briefing in plain language as you go: a machine showing offline while awake usually means the desktop app was closed; clips can report synced while still arriving one by one; originals may download on demand at export time.
 

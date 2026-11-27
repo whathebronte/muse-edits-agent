@@ -14,6 +14,12 @@ This document explains, in plain language, how my short-form video editing agent
 - A cloud drive folder (Google Drive works well) where finished exports are delivered to you as links.
 - Optional but strongly recommended: a voice cloning account (ElevenLabs or similar) if you want voiceovers in your own voice without recording every time, and a small set of offline analysis tools your agent can install itself (speech detection, word level transcription, face detection, loudness measurement, beat detection). Your agent can set these up; you do not need to.
 - Strongly recommended: yt-dlp, a free downloader your agent can install itself (it needs its own Python virtual environment on some systems, which your agent can handle). It downloads reels and other short videos as files, yours and reference creators' alike, so they can be audited properly: extract still frames with ffmpeg and check what is actually on screen, when hook text lands, how long it stays, where cuts fall. Platform tools and APIs mostly return text metadata (captions, counts, dates), so without the file itself an agent is guessing about everything visual. Use it as the pull route whenever another method struggles to fetch a video. One limit: public posts download with no login, but posts a platform shows only to signed-in accounts still need a signed-in browser session.
+- Recommended tools, explained before anything installs. During gear setup the agent recommends a small tool set and explains each one to you in simple terms first, one plain line per tool, installs only what you agree to, and verifies each one works:
+  - **yt-dlp** (core): downloads your reels and reference videos as real files, so style is studied from the actual picture.
+  - **ffmpeg** (core): pulls still frames out of videos and checks formats; the frame level audit work runs on it.
+  - **ShazamIO** (recommended): names the song in a reel or story when nothing labels it.
+  - **A loudness meter, pyloudnorm or equivalent** (recommended): measures how loud the music really is, in stereo, so levels stay consistent instead of being guessed from an in app meter.
+  - **A perceptual hash tool** (recommended): spots duplicate and near duplicate photos in a sequence, even a raw photo and its edited twin; the photo sequence audit depends on it.
 
 ### How clips get from phone to edit
 
