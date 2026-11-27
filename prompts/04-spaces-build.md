@@ -4,7 +4,7 @@ Paste this to your Muse after the design system is in place (see `../DESIGN-SYST
 
 ---
 
-Build me three spaces from this repo: https://github.com/<your-account>/muse-edits-agent
+Build me three spaces from this repo: https://github.com/whathebronte/muse-edits-agent
 
 Read DESIGN-SYSTEM.md in full first, then spaces/invites/TEMPLATE.md, spaces/brand-collabs/TEMPLATE.md and spaces/edits-queue/TEMPLATE.md. Build me an Invites space, a Brand Collabs space and an Edits Queue space that follow those templates almost exactly: same layout, same card faces, same statuses and colours, same behaviours, in the design language of DESIGN-SYSTEM.md.
 
